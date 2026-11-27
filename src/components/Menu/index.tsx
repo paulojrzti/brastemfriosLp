@@ -80,7 +80,7 @@ export function Menu() {
               </div>
               <div className="text-info text-xs 2xl:text-base whitespace-nowrap">
                 <h6 className="hidden 2xl:block">Telefone</h6>
-                <p>+55 27 99615-1769</p>
+                <p>+55 27 99615-1760</p>
               </div>
             </a>
             <a className="info link-hover flex gap-2 2xl:gap-4 items-center cursor-pointer">
