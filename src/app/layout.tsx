@@ -29,7 +29,7 @@ export default function RootLayout({
         <Menu />
         <main>{children}</main>
         <WhatsAppButton
-          phone="5527996151769"
+          phone="5527996151760"
           message="Olá, vim pelo site e gostaria de informações!"
         />
         <Footer />
